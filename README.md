@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225040017
+# Name:ALLEN PRAKASH J
+# Date:28/11/26
 
 
 # AIM:
@@ -29,6 +29,10 @@ A use case diagram is a graphical depiction of a user's possible interactions wi
 UML is the modeling toolkit that you can use to build your diagrams. Use cases are represented with a labeled oval shape.
 
 Stick figures represent actors in the process, and the actor's participation in the system is modeled with a line between the actor and use case.
+
+<img width="1231" height="959" alt="722539680-2a40bb25-38b8-46cf-a9fa-63af531ea9f3" src="https://github.com/user-attachments/assets/32f0208b-216a-4bc3-b359-1f6f10a09cc5" />
+
+
 # UML use case diagrams are ideal for:
 
 Representing the goals of system-user interactions
@@ -58,6 +62,7 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
+<img width="1004" height="699" alt="722540013-c984c936-6a40-47f2-9ec5-20ab0945caf7" src="https://github.com/user-attachments/assets/8aedfb2d-5883-4807-ae58-17da48f77b12" />
 
 
 
@@ -67,6 +72,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="1034" height="906" alt="722540042-dc12f7df-6f8f-4e04-947d-766b2e8f6c60" src="https://github.com/user-attachments/assets/b77fb385-4a83-4eb4-ae68-5f4a97a89b3d" />
 
 
 
@@ -81,6 +87,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="897" height="618" alt="722540091-76f1e989-0e50-4ad6-a04b-f454d5dba462" src="https://github.com/user-attachments/assets/27042fc4-8e8b-4289-a35a-234774c7bc85" />
 
 
 
@@ -99,6 +106,7 @@ Describe the steps performed in a UML use case.
 
 
 
+<img width="879" height="863" alt="722540130-48740481-ff94-4062-8f54-6d3d56df5ff7" src="https://github.com/user-attachments/assets/42faccdf-89aa-400a-a279-6d6c44bfd962" />
 
 
 # SEQUENCE DIAGRAM
@@ -119,6 +127,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="912" height="767" alt="722540171-300688d1-5890-4814-ae0e-b88748060d7e" src="https://github.com/user-attachments/assets/6e6de317-4ce3-4d14-8fdb-f2a0851f4ffd" />
 
 
 
